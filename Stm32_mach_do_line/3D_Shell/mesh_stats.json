@@ -1,0 +1,99 @@
+{
+  "params": {
+    "y_rear": -6.0,
+    "y_front": 200.0,
+    "half_width_rear": 62.5,
+    "half_width_fender": 65.5,
+    "half_width_nose": 51.0,
+    "wall_thickness": 2.0,
+    "wheel_y": 127.0,
+    "wheel_z_center": -9.0,
+    "wheel_arch_r": 39.5,
+    "switch_y_min": 59.0,
+    "switch_y_max": 81.0,
+    "switch_z_min": 3.0,
+    "switch_z_max": 21.0,
+    "cable_half_w": 20.0,
+    "cable_h": 15.0,
+    "mount_rear_x": 49.0,
+    "mount_rear_y": 8.0,
+    "mount_front_x": 41.0,
+    "mount_front_y": 176.0,
+    "socket_r": 3.25,
+    "magnet_r": 4.15,
+    "nx": 68,
+    "ny": 132,
+    "nz": 28
+  },
+  "shell": {
+    "vertices": 41988,
+    "triangles": 82468,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "watertight": true,
+    "volume_cm3": 102.6,
+    "surface_area_cm2": 1037.54,
+    "est_pla_weight_g": 127.2,
+    "est_print_time_hrs": 4.5,
+    "bbox": {
+      "x_min": -69.63,
+      "x_max": 69.63,
+      "width_x": 139.25,
+      "y_min": -14.2,
+      "y_max": 204.5,
+      "length_y": 218.7,
+      "z_min": 0.0,
+      "z_max": 75.27,
+      "height_z": 75.27
+    }
+  },
+  "snap_posts_x4": {
+    "vertices": 664,
+    "triangles": 1232,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "watertight": true,
+    "volume_cm3": 3.61,
+    "surface_area_cm2": 47.26,
+    "est_pla_weight_g": 4.5,
+    "est_print_time_hrs": 0.2,
+    "bbox": {
+      "x_min": -21.0,
+      "x_max": 21.0,
+      "width_x": 42.0,
+      "y_min": -20.0,
+      "y_max": 30.5,
+      "length_y": 50.5,
+      "z_min": 0.0,
+      "z_max": 9.6,
+      "height_z": 9.6
+    }
+  },
+  "fit_test_frame": {
+    "vertices": 1404,
+    "triangles": 2784,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "watertight": true,
+    "volume_cm3": 10.25,
+    "surface_area_cm2": 129.71,
+    "est_pla_weight_g": 12.7,
+    "est_print_time_hrs": 0.5,
+    "bbox": {
+      "x_min": -66.48,
+      "x_max": 66.48,
+      "width_x": 132.97,
+      "y_min": -7.96,
+      "y_max": 191.93,
+      "length_y": 199.89,
+      "z_min": 0.0,
+      "z_max": 3.2,
+      "height_z": 3.2
+    }
+  },
+  "webgl_lod": {
+    "watertight": true,
+    "verts": 12686,
+    "tris": 25160
+  }
+}

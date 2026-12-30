@@ -1,0 +1,45 @@
+# OS & Office temp files
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*
+
+# Altium Designer temp/history/logs
+History/
+__Previews/
+Project Logs for */
+*.SchDocPreview
+*.PcbDocPreview
+
+# Visual Studio / .NET build outputs
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Embedded / Keil / STM32 / ESP-IDF build outputs
+Debug/
+Release/
+Listings/
+Objects/
+DebugConfig/
+build/
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.axf
+*.dep
+*.uvguix.*
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*adminsdk*.json
+
+# Duplicate source archive (51.8 MB)
+BTL_L01_N1_Full_Source.zip

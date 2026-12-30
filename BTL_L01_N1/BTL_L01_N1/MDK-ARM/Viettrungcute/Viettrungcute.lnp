@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"viettrungcute\startup_stm32f103xb.o"
+"viettrungcute\main.o"
+"viettrungcute\stm32f1xx_it.o"
+"viettrungcute\stm32f1xx_hal_msp.o"
+"viettrungcute\fuzzy_pid.o"
+"viettrungcute\esp32_uart.o"
+"viettrungcute\stm32f1xx_hal_gpio_ex.o"
+"viettrungcute\stm32f1xx_hal_tim.o"
+"viettrungcute\stm32f1xx_hal_tim_ex.o"
+"viettrungcute\stm32f1xx_hal.o"
+"viettrungcute\stm32f1xx_hal_rcc.o"
+"viettrungcute\stm32f1xx_hal_rcc_ex.o"
+"viettrungcute\stm32f1xx_hal_gpio.o"
+"viettrungcute\stm32f1xx_hal_dma.o"
+"viettrungcute\stm32f1xx_hal_cortex.o"
+"viettrungcute\stm32f1xx_hal_pwr.o"
+"viettrungcute\stm32f1xx_hal_flash.o"
+"viettrungcute\stm32f1xx_hal_flash_ex.o"
+"viettrungcute\stm32f1xx_hal_exti.o"
+"viettrungcute\stm32f1xx_hal_adc.o"
+"viettrungcute\stm32f1xx_hal_adc_ex.o"
+"viettrungcute\stm32f1xx_hal_uart.o"
+"viettrungcute\system_stm32f1xx.o"
+--strict --scatter "Viettrungcute\Viettrungcute.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Viettrungcute.map" -o Viettrungcute\Viettrungcute.axf
